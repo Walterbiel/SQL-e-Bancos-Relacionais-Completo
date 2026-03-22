@@ -1,0 +1,45 @@
+# =============================================================================
+# .gitignore — SQL para Engenharia de Dados
+# =============================================================================
+
+# Arquivos de senhas e variáveis de ambiente
+.env
+.env.local
+*.secret
+
+# Dumps de banco de dados (podem conter dados sensíveis)
+*.sql.gz
+*.dump
+*.backup
+*.bak
+
+# Arquivos de dados temporários / exportações
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+!data/exemplo/*.csv    # exceto arquivos de exemplo na pasta data/
+
+# Logs
+*.log
+logs/
+
+# Editores e IDEs
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# pgAdmin
+pgadmin4.db
+
+# Temporários
+tmp/
+temp/
+*.tmp
+
+# Windows
+desktop.ini
